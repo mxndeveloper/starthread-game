@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://b4qjowqydgps0"]
+
+[ext_resource type="Script" uid="uid://nsgaittwyafy" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=381078400]
+script = ExtResource("1_ig7tw")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=37769024]
+position = Vector2(540, 960)
+
+[node name="CurrentLine" type="Line2D" parent="." unique_id=577767299]
+
+[node name="SuccessSound" type="AudioStreamPlayer2D" parent="." unique_id=569494324]
+
+[node name="FailSound" type="AudioStreamPlayer2D" parent="." unique_id=1404803034]
+
+[node name="GameOverSound" type="AudioStreamPlayer2D" parent="." unique_id=1780177191]
+
+[node name="UI_Canvas" type="CanvasLayer" parent="." unique_id=974307994]
+
+[node name="ScoreLabel" type="Label" parent="UI_Canvas" unique_id=27497303]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 81.0
+offset_bottom = 43.0
+text = "Score: 0"
+
+[node name="LivesLabel" type="Label" parent="UI_Canvas" unique_id=1708355343]
+offset_left = 1000.0
+offset_top = 20.0
+offset_right = 1057.0
+offset_bottom = 43.0
+text = "Lives: 3"
+horizontal_alignment = 2
+
+[node name="GameOverLabel" type="Label" parent="UI_Canvas" unique_id=895255864]
+offset_right = 92.0
+offset_bottom = 23.0
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RestartButton" type="Button" parent="UI_Canvas" unique_id=1997979362]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="ComboLabel" type="Label" parent="UI_Canvas" unique_id=1967152759]
+offset_right = 40.0
+offset_bottom = 23.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ShareButton" type="Button" parent="UI_Canvas" unique_id=395740257]
+offset_right = 8.0
+offset_bottom = 8.0

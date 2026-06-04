@@ -1,0 +1,6 @@
+# Godot ignores
+*.tmp
+*.import
+.DS_Store
+Thumbs.db
+*.uid

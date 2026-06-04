@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dp4ughk10n0oh"]
+
+[ext_resource type="Script" uid="uid://bg5qp410b7f0e" path="res://circle.gd" id="1_ot13w"]
+
+[node name="Circle" type="Area2D" unique_id=1311217313]
+script = ExtResource("1_ot13w")
