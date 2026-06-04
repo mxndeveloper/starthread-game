@@ -1,6 +1,28 @@
-# Godot ignores
-*.tmp
+# Godot 4+ specific
+.godot/
+android/
+ios/
 *.import
+*.uid
+*.tmp
+*.log
+
+# Editor settings (optional – some devs commit these)
+# .editorconfig
+
+# OS generated files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Compiled files (if any)
+*.exe
+*.dll
+*.so
+*.dylib.godot/
+android/
+*.import
 *.uid
+*.tmp
+.DS_Store
+Thumbs.db
