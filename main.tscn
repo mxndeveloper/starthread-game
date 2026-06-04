@@ -40,7 +40,6 @@ text = "Lives: 3"
 horizontal_alignment = 2
 
 [node name="GameOverLabel" type="Label" parent="UI_Canvas" unique_id=895255864]
-visible = false
 offset_left = 540.0
 offset_top = 800.0
 offset_right = 632.0
